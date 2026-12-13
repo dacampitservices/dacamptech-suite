@@ -1,0 +1,13 @@
+{
+  "app": "DaSign",
+  "url": "https://dasign.dacamptech.com",
+  "certificate": {
+    "documentTitle": "Bilateral Non-Disclosure Agreement (NDA)",
+    "signingMode": "zero-login-magic-link",
+    "linkFormat": "/s/<unique-signer-token>",
+    "flattenedPdf": true,
+    "sha256Fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "complianceStandards": ["Philippine RA 8792", "US ESIGN Act", "EU eIDAS"],
+    "auditFields": ["signerName", "signerEmail", "utcTimestamp", "ipAddress", "userAgent"]
+  }
+}
