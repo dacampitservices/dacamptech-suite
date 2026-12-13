@@ -1,0 +1,15 @@
+{
+  "app": "ClearBill",
+  "url": "https://clearbill.dacamptech.com",
+  "invoice": {
+    "invoiceNumber": "INV-2026-0412",
+    "currency": "USD",
+    "zeroLoginShareLink": true,
+    "lineItems": [
+      { "description": "Dedicated AI Data Annotation Pod (3 FTE Seats)", "quantity": 480, "unit": "hr", "rate": 6.0, "amount": 2880.0 },
+      { "description": "Senior QA Lead & Dual-Pass Audit Oversight", "quantity": 1, "unit": "lot", "rate": 0.0, "amount": 0.0 }
+    ],
+    "subtotal": 2880.0,
+    "status": "SENT"
+  }
+}
