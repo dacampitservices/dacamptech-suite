@@ -1,0 +1,28 @@
+{
+  "suite": "DACAMP TECH",
+  "hubUrl": "https://dacamptech.com",
+  "parentCompany": "DACAMP IT Services",
+  "products": [
+    {
+      "id": "shiftroulette",
+      "name": "Shift Roulette",
+      "url": "https://shiftroulette.dacamptech.com",
+      "category": "Workforce Scheduling & Shift Rotation",
+      "features": ["Weighted Rotation Wheels", "Fair Workweek & 11h Rest Guardrails", "CSV Roster Auto-Assign", ".ics Calendar Export"]
+    },
+    {
+      "id": "clearbill",
+      "name": "ClearBill",
+      "url": "https://clearbill.dacamptech.com",
+      "category": "Client Invoicing & Bill Tracking",
+      "features": ["Itemized Line-Item Invoices", "Zero-Login Client Payment Links", "Incoming & Outgoing Bill Folders"]
+    },
+    {
+      "id": "dasign",
+      "name": "DaSign",
+      "url": "https://dasign.dacamptech.com",
+      "category": "Zero-Login PDF E-Signatures",
+      "features": ["Master PDF Field Placement", "Unique /s/ Magic Links", "CSV Bulk Recipient Import", "SHA-256 Audit Certificates"]
+    }
+  ]
+}
