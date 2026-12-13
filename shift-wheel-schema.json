@@ -1,0 +1,18 @@
+{
+  "app": "Shift Roulette",
+  "url": "https://shiftroulette.dacamptech.com",
+  "wheel": {
+    "folder": "24/7 Operations Pod - Bayawan Hub",
+    "guardrails": {
+      "fairWorkweekNoticeDays": 14,
+      "minRestHoursBetweenShifts": 11,
+      "preventClopening": true
+    },
+    "shifts": [
+      { "label": "US EST Morning", "hours": "08:00-17:00 EST", "weight": 40, "headcountCap": 8 },
+      { "label": "UK GMT Overlap", "hours": "09:00-18:00 GMT", "weight": 35, "headcountCap": 6 },
+      { "label": "APAC Overnight QA", "hours": "22:00-07:00 PHT", "weight": 25, "headcountCap": 4 }
+    ],
+    "exports": ["CSV", "PNG", "ICS"]
+  }
+}
